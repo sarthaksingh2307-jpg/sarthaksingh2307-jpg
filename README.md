@@ -15,7 +15,6 @@ The code for these is private, so the live sites are the best place to look.
 
 - Brought in **50+ podcasters** for OneShot, Tessact's AI podcast clipping product.
 - Started **Flare Wear India**, a women's wear brand that reached **300K+ organic views** in its first 30 days.
-- Lead a **team of 7** at Tessact.
 
 ### Get in touch
 
