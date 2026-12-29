@@ -4,12 +4,10 @@ I work on growth marketing and go-to-market in the Founder's Office at [Tessact]
 
 ### What I've built
 
-| | |
-|---|---|
-| **[dubbing.tessact.ai](https://dubbing.tessact.ai/)** | The sales site for Tessact's AI dubbing product |
-| **[work.sarthaksingh.site](https://work.sarthaksingh.site/)** | My marketing portfolio, with my [website design work](https://work.sarthaksingh.site/websites) |
-| **[sarthaksingh.site](https://sarthaksingh.site/)** | My full work history and résumé |
-| **AI-assisted outbound system** | Researches prospects, finds the right contact, drafts the emails and schedules the follow-ups |
+- **[dubbing.tessact.ai](https://dubbing.tessact.ai/)**: the sales site for Tessact's AI dubbing product.
+- **[work.sarthaksingh.site](https://work.sarthaksingh.site/)**: my marketing portfolio, with my [website design work](https://work.sarthaksingh.site/websites).
+- **[sarthaksingh.site](https://sarthaksingh.site/)**: my full work history and résumé.
+- **An AI-assisted outbound system**: it researches prospects, finds the right contact, drafts the emails and schedules the follow-ups.
 
 The code for these is private, so the live sites are the best place to look.
 
